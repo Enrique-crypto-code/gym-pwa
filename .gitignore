@@ -1,0 +1,16 @@
+# Streamlit & Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env
+
+# Database (Excluida para no subir datos sensibles/locales)
+*.db
+*.sqlite3
+
+# Windows
+Thumbs.db
+Desktop.ini
